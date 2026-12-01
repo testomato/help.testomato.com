@@ -10,7 +10,7 @@ The **is unchanged** operator tells you when a value on the page changes, such a
 ## How it works
 
 1. Add a rule, pick what to watch, for example **HTML Title Tag**, and choose the operator **is unchanged**. The rule needs no value.
-2. The first run stores the value it finds on the page as the baseline, and the rule passes.
+2. The first run stores the value it finds on the page as the baseline, and the rule passes. The check shows the stored value next to the rule, with the date it was stored.
 3. A later run with a different value fails the rule. The failure shows both values, for example `HTML Title Tag changed from "Pricing" to "Pricing – Black Friday"`.
 4. If the change was intended, open the check and click **Accept new value** on the failing rule. The new value becomes the baseline, and Testomato runs the check again.
 
