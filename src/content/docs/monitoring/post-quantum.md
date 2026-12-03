@@ -69,7 +69,7 @@ A post-quantum server prints `Negotiated TLS1.3 group: X25519MLKEM768`. Any othe
 
 ## What about certificates?
 
-The certificate proves that the server is who it claims to be. It stays classical (RSA or ECDSA) even on a post-quantum connection, and that is less urgent: a forged signature only matters during the connection itself, so recorded traffic does not help an attacker. Post-quantum certificates signed with ML-DSA are not issued by public certificate authorities yet. Cloudflare plans to issue its first ones in 2027.
+The certificate proves that the server is who it claims to be. It stays classical (RSA or ECDSA) even on a post-quantum connection, and that is less urgent: a forged signature only matters during the connection itself, so recorded traffic does not help an attacker. Public certificate authorities do not issue post-quantum certificates yet. Cloudflare plans to issue its first post-quantum certificates in early 2027.
 
 ## Sources
 
