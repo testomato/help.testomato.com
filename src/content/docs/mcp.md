@@ -75,6 +75,13 @@ You don't need to use the tool names. Ask in your own words, and the assistant p
 
 Tools marked **Requires confirmation** show what they will do and wait for your OK. A confirmation works once, within 2 minutes.
 
+<figure>
+  <img src="/img/mcp-confirmation-dialog.png" width="420" height="97" alt="Dialog titled testomato asks for your input: Run 10 check(s) of project testomato.com now, outside their schedule? It has a Confirm checkbox and Send and Decline buttons.">
+  <figcaption style="font-style: italic; font-size: var(--sl-text-sm);">A confirmation dialog in Claude Code for VS Code</figcaption>
+</figure>
+
+### All tools
+
 <details>
 <summary>Projects and monitoring</summary>
 
