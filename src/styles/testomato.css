@@ -241,3 +241,8 @@
 		transform: rotate(-90deg);
 	}
 }
+
+.sl-markdown-content .scroll-code .expressive-code pre {
+	max-height: 14rem;
+	overflow-y: auto;
+}
