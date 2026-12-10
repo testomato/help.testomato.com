@@ -33,6 +33,8 @@ claude mcp add --transport http --scope user testomato https://testomato.com/api
 
 Run **MCP: Open User Configuration** from the Command Palette and add the server. VS Code asks for your token when the server first starts and doesn't store it in the file.
 
+<div class="scroll-code">
+
 ```json
 {
   "inputs": [
@@ -52,6 +54,8 @@ Run **MCP: Open User Configuration** from the Command Palette and add the server
   }
 }
 ```
+
+</div>
 
 The tools are available in Copilot Chat in Agent mode.
 
@@ -87,13 +91,13 @@ Tools marked **Requires confirmation** show what they will do and wait for your 
 
 | Tool | What it does | Requires confirmation |
 | --- | --- | --- |
-| `list_projects` | Lists your projects |  |
-| `get_project_status` | Shows a project and whether its site is up |  |
-| `get_uptime` | Uptime percentage for a period |  |
-| `get_response_times` | Average, minimum and maximum response time for a period |  |
-| `list_incidents` | Incidents for a period, newest first |  |
-| `create_project` | Adds a project for a website |  |
-| `update_project` | Changes a project's settings, such as its title, how often checks run or uptime monitoring |  |
+| `list_projects` | Lists your projects | |
+| `get_project_status` | Shows a project and whether its site is up | |
+| `get_uptime` | Uptime percentage for a period | |
+| `get_response_times` | Average, minimum and maximum response time for a period | |
+| `list_incidents` | Incidents for a period, newest first | |
+| `create_project` | Adds a project for a website | |
+| `update_project` | Changes a project's settings, such as its title, how often checks run or uptime monitoring | |
 
 </details>
 
@@ -102,20 +106,20 @@ Tools marked **Requires confirmation** show what they will do and wait for your 
 
 | Tool | What it does | Requires confirmation |
 | --- | --- | --- |
-| `list_tests` | Lists the checks in a project with the result of their last run |  |
-| `get_test` | Shows one check in full: its rules, template, notice and download options |  |
-| `list_rule_types` | Lists the rule types, the operators each one accepts and the [SEO presets](/checks/seo-presets/) |  |
-| `create_test` | Adds a check, with the rules you ask for or the default ones |  |
-| `add_tests` | Adds one check per URL, up to 100 URLs at once |  |
-| `update_test` | Changes a check's URL, name, rules, notice, template or download options |  |
-| `copy_test` | Copies a check into the same group. The copy starts disabled. |  |
-| `set_tests_enabled` | Enables or disables checks |  |
-| `move_tests` | Moves checks to another check group in the same project |  |
-| `find_page_forms` | Lists the forms on a page, to create a form check |  |
-| `create_form_test` | Adds a form check that submits a form and checks the response. The check is saved under the URL the form submits to, not the page URL. |  |
+| `list_tests` | Lists the checks in a project with the result of their last run | |
+| `get_test` | Shows one check in full: its rules, template, notice and download options | |
+| `list_rule_types` | Lists the rule types, the operators each one accepts and the [SEO presets](/checks/seo-presets/) | |
+| `create_test` | Adds a check, with the rules you ask for or the default ones | |
+| `add_tests` | Adds one check per URL, up to 100 URLs at once | |
+| `update_test` | Changes a check's URL, name, rules, notice, template or download options | |
+| `copy_test` | Copies a check into the same group. The copy starts disabled. | |
+| `set_tests_enabled` | Enables or disables checks | |
+| `move_tests` | Moves checks to another check group in the same project | |
+| `find_page_forms` | Lists the forms on a page, to create a form check | |
+| `create_form_test` | Adds a form check that submits a form and checks the response. The check is saved under the URL the form submits to, not the page URL. | |
 | `delete_test` | Deletes a check | Yes |
 | `run_project_tests` | Runs a project's checks now | Yes |
-| `list_value_changes` | Lists the changes that [is unchanged](/checks/change-detection/) rules found and that wait for you to accept them |  |
+| `list_value_changes` | Lists the changes that [is unchanged](/checks/change-detection/) rules found and that wait for you to accept them | |
 | `accept_value_change` | Accepts the new value an **is unchanged** rule found | Yes |
 
 </details>
@@ -125,13 +129,13 @@ Tools marked **Requires confirmation** show what they will do and wait for your 
 
 | Tool | What it does | Requires confirmation |
 | --- | --- | --- |
-| `get_project_areas` | Lists the check groups in a project with their rules |  |
-| `create_area` | Adds a [check group](/monitoring/groups/) with its rules |  |
-| `update_area` | Changes a check group's name, rules or monitoring interval |  |
+| `get_project_areas` | Lists the check groups in a project with their rules | |
+| `create_area` | Adds a [check group](/monitoring/groups/) with its rules | |
+| `update_area` | Changes a check group's name, rules or monitoring interval | |
 | `delete_area` | Deletes a check group with all its checks | Yes |
-| `list_templates` | Lists your rule templates |  |
-| `create_template` | Adds a rule template |  |
-| `update_template` | Changes a rule template. Every check that uses it runs the new rules from its next run. |  |
+| `list_templates` | Lists your rule templates | |
+| `create_template` | Adds a rule template | |
+| `update_template` | Changes a rule template. Every check that uses it runs the new rules from its next run. | |
 | `delete_template` | Deletes a rule template | Yes |
 
 </details>
@@ -141,12 +145,12 @@ Tools marked **Requires confirmation** show what they will do and wait for your 
 
 | Tool | What it does | Requires confirmation |
 | --- | --- | --- |
-| `list_project_members` | Lists the members of a project and their roles |  |
-| `list_roles` | Lists the roles you can give in a project and their permissions |  |
+| `list_project_members` | Lists the members of a project and their roles | |
+| `list_roles` | Lists the roles you can give in a project and their permissions | |
 | `add_project_member` | Gives a person access to a project by e-mail. They get an e-mail, with a link to set a password if they're new to Testomato. | Yes |
-| `update_project_member` | Changes a member's role or sends a pending invitation again, at most once every 10 minutes |  |
+| `update_project_member` | Changes a member's role or sends a pending invitation again, at most once every 10 minutes | |
 | `remove_project_member` | Takes a member's access to a project away | Yes |
-| `save_role` | Adds a custom role or changes its permissions |  |
+| `save_role` | Adds a custom role or changes its permissions | |
 | `delete_role` | Deletes a custom role you created. Members with the role get the project guest role. | Yes |
 
 </details>
@@ -156,8 +160,8 @@ Tools marked **Requires confirmation** show what they will do and wait for your 
 
 | Tool | What it does | Requires confirmation |
 | --- | --- | --- |
-| `get_notification_settings` | Shows how you are alerted about a project |  |
-| `update_notification_settings` | Turns your alert channels on or off for a project and changes the alert sensitivity |  |
+| `get_notification_settings` | Shows how you are alerted about a project | |
+| `update_notification_settings` | Turns your alert channels on or off for a project and changes the alert sensitivity | |
 
 </details>
 
@@ -166,13 +170,13 @@ Tools marked **Requires confirmation** show what they will do and wait for your 
 
 | Tool | What it does | Requires confirmation |
 | --- | --- | --- |
-| `list_status_pages` | Lists the [status pages](/monitoring/status-pages/) of a project with their scheduled maintenance |  |
-| `create_status_page` | Adds a status page |  |
-| `update_status_page` | Changes a status page's address, title, description, colour, password, publishing or checks |  |
+| `list_status_pages` | Lists the [status pages](/monitoring/status-pages/) of a project with their scheduled maintenance | |
+| `create_status_page` | Adds a status page | |
+| `update_status_page` | Changes a status page's address, title, description, colour, password, publishing or checks | |
 | `delete_status_page` | Deletes a status page and its subscribers | Yes |
-| `add_status_page_maintenance` | Adds a scheduled maintenance to a status page |  |
+| `add_status_page_maintenance` | Adds a scheduled maintenance to a status page | |
 | `remove_status_page_maintenance` | Removes a scheduled maintenance from a status page | Yes |
-| `update_status_badge` | Shows the status badge settings, or turns the badge on or off |  |
+| `update_status_badge` | Shows the status badge settings, or turns the badge on or off | |
 | `rotate_status_badge_token` | Gives the status badge a new address. The old address stops working. | Yes |
 
 </details>
