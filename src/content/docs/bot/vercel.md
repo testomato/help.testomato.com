@@ -32,7 +32,7 @@ The rule then appears under **Project rules**, where you can toggle it off witho
 :::caution
 The rule pictured above matches on the user agent alone, which is the quickest thing to set up and the weakest — the header is trivial to forge, so anyone who sends it walks straight past your firewall. Add the IP condition and combine the two with **AND**.
 
-Match on `Testomatobot`, not on `Testomatobot/1.0` or `minicrawler/5.2.7`. The platform and `minicrawler` version change between releases, and a rule pinned to one of them stops matching without warning.
+Match on `Testomatobot`, not on `Testomatobot/1.0` or `minicrawler/5.3.2`. The platform and `minicrawler` version change between releases, and a rule pinned to one of them stops matching without warning.
 :::
 
 ## Generate the rule with a prompt
