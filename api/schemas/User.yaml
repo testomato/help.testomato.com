@@ -47,10 +47,6 @@ properties:
     type: integer
     format: int32
     example: 1
-  apiKey:
-    type: string
-    description: User API Key
-    example: abcdef
   id:
     type: string
     example: 7
