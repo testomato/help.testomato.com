@@ -31,7 +31,7 @@ The plugin only runs in `wp-admin`. It adds nothing to your front-end pages — 
 
 ## Connecting your site
 
-![The Testomato Monitoring connect form in WordPress settings](/img/wordpress/connect.png)
+<img src="/img/wordpress/connect.png" width="700" height="324" alt="The Testomato Monitoring connect form in WordPress settings">
 
 1. The **Your email** field is pre-filled with your WordPress administration email. Change it if you want the Testomato account to live under a different address.
 2. Click **Connect**.
@@ -77,7 +77,7 @@ Once the site is connected, **Settings → Testomato Monitoring** shows a summar
 
 ## The dashboard widget
 
-![The Testomato Monitoring dashboard widget showing the project row, 7-day uptime, the 24-hour response-time trend and the list of checks](/img/wordpress/widget.png)
+<img src="/img/wordpress/widget.png" width="300" height="491" alt="The Testomato Monitoring dashboard widget showing the project row, 7-day uptime, the 24-hour response-time trend and the list of checks">
 
 The plugin adds a **Testomato Monitoring** widget to the WordPress dashboard. It shows the project's 7-day uptime, 24-hour response time and the status of each check, with links to the project in Testomato. The refresh icon fetches the latest status immediately.
 
