@@ -43,7 +43,7 @@ That is the whole setup for a new account: nothing to copy and no password to ch
 
 ### What happens when you connect
 
-- A Testomato account is created for the email address you entered — or, if that address already has one, the existing account is used once you paste its API token.
+- A Testomato account is created for the email address you entered — or, if that address already has one, the existing account is used once you paste a Testomato API token from it.
 - A project is created for this site's home URL — or, when the account already has a project for this site, that project is adopted instead of a duplicate being created.
 - Testomato reads your homepage and suggests the key pages worth monitoring; those URLs are added to the project as tests.
 - When WooCommerce is active, the **cart** and **checkout** URLs are added as well.
@@ -53,8 +53,9 @@ That is the whole setup for a new account: nothing to copy and no password to ch
 
 That is a normal case, not a failure. When the address you enter is already registered with Testomato, the plugin recognises it immediately and does **not** email a code — codes only confirm the address of a new sign-up and can never sign an existing account in. A **Reconnect an existing account** section appears on the settings page instead:
 
-1. In Testomato, open **account settings → API token** and copy the token.
-2. Paste it into the plugin's **Testomato API token** field and click **Reconnect with API token**.
+1. In Testomato, open **account settings → API & access**.
+2. Enter a **Token name** you will recognise, such as the site name, preferably set **Token lifetime** to **No expiration**, and click **Create token**. See [API tokens](/account/api-tokens/#create-a-personal-access-token) for screenshots of these steps.
+3. Copy the token, paste it into the plugin's **Testomato API token** field and click **Reconnect with API token**.
 
 What happens next depends on what the account already holds:
 
@@ -64,7 +65,7 @@ What happens next depends on what the account already holds:
 
 :::caution
 
-Two things to know before you reconnect. The token from account settings is only valid for about an hour, so copy it and paste it into WordPress right away. And connecting this way issues this site its own long-lived token, which **replaces the account's previous API token** — any script or integration still using the old token stops working until you give it the new one from account settings.
+The site keeps using the token you paste. If the token expires or you revoke it, the dashboard widget stops working until you paste a new one.
 
 :::
 
@@ -128,7 +129,7 @@ The plugin contacts the Testomato API at `https://testomato.com/api` and sends:
 
 **No content of your posts, users, comments or media is ever sent.** Testomato then crawls the public pages of your site from its own servers, the same way a search-engine crawler does — see [TestomatoBot](/bot/about/).
 
-The tokens returned by the API are stored in the WordPress options table under the `testomato_monitoring_` prefix.
+The tokens the site uses, including a pasted Testomato API token, are stored in the WordPress options table under the `testomato_monitoring_` prefix.
 
 Service terms: [testomato.com/terms-of-service](https://testomato.com/terms-of-service) · Privacy policy: [testomato.com/privacy-policy](https://testomato.com/privacy-policy)
 
@@ -140,11 +141,11 @@ Testomato validates the URL by fetching it before creating the project, so the s
 
 ### The email address already has a Testomato account
 
-Not a problem — the plugin detects it before anything else happens and offers **Reconnect with API token**. Paste the token from **account settings → API token** in Testomato; see [Already have a Testomato account?](#already-have-a-testomato-account) above. No code is emailed in this case, so do not wait for one.
+Not a problem — the plugin detects it before anything else happens and offers **Reconnect with API token**. Create a token under **account settings → API & access** in Testomato and paste it; see [Already have a Testomato account?](#already-have-a-testomato-account) above. No code is emailed in this case, so do not wait for one.
 
 ### The API token is refused
 
-Tokens from the account settings page expire after about an hour, so one copied earlier in the day no longer works. Copy a fresh token and paste it into WordPress straight away. If the plugin instead reports that several projects match this site, remove the duplicates in Testomato first — it will not choose between them for you.
+The plugin refuses expired and revoked tokens. It also refuses short-lived sign-in tokens from `/api/authenticate`. Create a new token under **account settings → API & access**, preferably with **No expiration**, and paste that one. If the plugin instead reports that several projects match this site, remove the duplicates in Testomato first — it will not choose between them for you.
 
 ### The one-time code never arrives
 
