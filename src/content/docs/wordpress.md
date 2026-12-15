@@ -89,11 +89,11 @@ If you don't want the widget, use the **Screen Options** menu at the top of the 
 
 The plugin bootstraps the project; everything after that is managed in Testomato. Click **Open Testomato dashboard** and you can:
 
-- add or remove monitored URLs, including pages behind a login;
-- define the text, HTML, headers or [structured data](/checks/json-ld/) that must be present on a page — see [Checks](/checks/string-checks/);
-- set response-time thresholds and the check interval;
-- choose where alerts go — email, Slack, webhooks and the other [notification channels](/notifications/channels/);
-- invite colleagues to the project.
+- Add or remove monitored URLs, including pages behind a login.
+- Define the text, HTML, headers or [structured data](/checks/json-ld/) that must be present on a page — see [Checks](/checks/string-checks/).
+- Set response-time thresholds and the check interval.
+- Choose where alerts go — email, Slack, webhooks and the other [notification channels](/notifications/channels/).
+- Invite colleagues to the project.
 
 Changes made in the dashboard are not written back to WordPress. The plugin reads status only.
 
