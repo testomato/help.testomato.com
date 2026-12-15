@@ -143,7 +143,7 @@ The first check results need a few minutes to appear after connecting. If the wi
 
 ### The widget reports a problem but the site looks fine
 
-Testomato tests from outside your network, so it sees what an external visitor sees — including latency, geo-blocking and rate limiting that never affect you locally. [Why does Testomato say my site is down when it's not?](/monitoring/uptime/) covers the usual causes.
+Testomato tests from outside your network, so it sees what an external visitor sees — including latency, geo-blocking and rate limiting that never affect you locally. [Why does Testomato say my site is down when it's not?](/monitoring/uptime/#why-does-testomato-say-my-site-is-down-when-its-not) covers the usual causes.
 
 ## Getting help
 
