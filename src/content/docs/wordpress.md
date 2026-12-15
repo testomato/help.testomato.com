@@ -55,11 +55,13 @@ That is a normal case, not a failure. When the address you enter is already regi
 2. Enter a **Token name** you will recognise, such as the site name, preferably set **Token lifetime** to **No expiration**, and click **Create token**. See [API tokens](/account/api-tokens/#create-a-personal-access-token) for screenshots of these steps.
 3. Copy the token, paste it into the plugin's **Testomato API token** field and click **Reconnect with API token**.
 
-What happens next depends on what the account already holds:
+What the plugin does next depends on the projects already in the account:
 
-- **No project for this site** — the site is added as a new project, exactly as a fresh sign-up would be.
-- **One project already matches this site** — that project is adopted with its full history; no duplicate is created and nothing inside it is changed.
-- **Two or more projects match** — the plugin stops and names the candidates rather than guessing. Remove the duplicates in Testomato, or connect the site from the project you want to keep, and try again.
+| The account has | The plugin |
+| --- | --- |
+| No project for this site | Adds the site as a new project |
+| One project for this site | Uses that project and its history, unchanged |
+| Two or more projects for this site | Stops and lists them. Remove the duplicates in Testomato and try again |
 
 :::caution
 
