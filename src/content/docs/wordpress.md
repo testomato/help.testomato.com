@@ -73,23 +73,13 @@ The site keeps using the token you paste. If the token expires or you revoke it,
 
 ![The Testomato Monitoring settings page after connecting](/img/wordpress/connected.png)
 
-Once the site is connected, **Settings → Testomato Monitoring** shows:
-
-- **Open Testomato dashboard** — a one-click link that signs you in to your Testomato project without a password.
-- **What we monitor** — a summary of what the project checks.
-- **Disconnect** — see [Disconnecting](#disconnecting-the-site) below.
+Once the site is connected, **Settings → Testomato Monitoring** shows a summary of what the project checks, an **Open Testomato dashboard** link that signs you in to your project without a password, and a **Disconnect** button (see [Disconnecting](#disconnecting-the-site)).
 
 ## The dashboard widget
 
 ![The Testomato Monitoring dashboard widget showing the project row, 7-day uptime, the 24-hour response-time trend and the list of checks](/img/wordpress/widget.png)
 
-The plugin adds a **Testomato Monitoring** widget to the main WordPress dashboard. From top to bottom it shows:
-
-- **Project** — the trial status and links to **Checks**, **Reports**, **Settings** and **Dashboard** in Testomato. The refresh icon fetches the latest status immediately.
-- **Uptime · last 7 days** — the uptime percentage and one bar per day.
-- **Response time · 24h** — the average response time and a trend line for the last day.
-- **Checks** — how many checks are failing, then each check with its status and, when it fails, the reason.
-- **Set up Slack alerts →** — a link to the Slack notification settings in Testomato.
+The plugin adds a **Testomato Monitoring** widget to the WordPress dashboard. It shows the project's 7-day uptime, 24-hour response time and the status of each check, with links to the project in Testomato. The refresh icon fetches the latest status immediately.
 
 Status values are cached for a few minutes. The charts use a copy of [Chart.js](https://www.chartjs.org/) bundled in the plugin, so no CDN is contacted from your admin.
 
