@@ -49,3 +49,7 @@ Reports are separate from alerts. Each one sums up uptime, response times and in
 To change how often you get them, open [Account settings](https://testomato.com/app/user/settings#notifications) and choose an **Email report schedule**: daily, weekly, every 2 weeks, monthly or none. New accounts get weekly reports.
 
 Newsletters, tips, offers and release news are switched on and off under **Email subscriptions** on the same page.
+
+## Further reading
+
+* [Guide to Downtime Alerts and Notifications](https://testomato.com/blog/monitoring-alerts/)
