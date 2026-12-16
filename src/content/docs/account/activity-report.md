@@ -2,7 +2,7 @@
 title: Activity report
 description: See sign-ins, account changes, project membership changes and billing changes recorded on your Testomato account.
 sidebar:
-  order: 3
+  order: 4
 ---
 The activity report lists security-related events on your account from the last 90 days, newest first. Use it to spot sign-ins or changes you don't recognise.
 

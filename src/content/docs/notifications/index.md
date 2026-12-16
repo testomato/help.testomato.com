@@ -41,3 +41,11 @@ Testomato can send alerts to:
 * [SMS (Twilio)](/notifications/channels/#sms-twilio)
 
 See [Notification channels](/notifications/channels/) for how to connect each of them, and [Alert settings](/notifications/settings/) for choosing which ones alert you for each project.
+
+## Email reports and subscriptions
+
+Reports are separate from alerts. Each one sums up uptime, response times and incidents for your active projects.
+
+To change how often you get them, open [Account settings](https://testomato.com/app/user/settings#notifications) and choose an **Email report schedule**: daily, weekly, every 2 weeks, monthly or none. New accounts get weekly reports.
+
+Newsletters, tips, offers and release news are switched on and off under **Email subscriptions** on the same page.

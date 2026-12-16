@@ -14,6 +14,10 @@ Changing or resetting your password revokes all your [personal access tokens](/a
 
 To check recent sign-ins and changes to your account, see the [activity report](/account/activity-report/).
 
+## How can I export my data?
+
+Open [Account settings](https://testomato.com/app/user/settings#account) and click **Download export** under **Export account data**. You get a JSON file with your account details, projects, groups and checks. Passwords and API keys are masked.
+
 ## How can I delete Testomato Account?
 
 If you're considering **deleting your Testomato account**, we'd love the 

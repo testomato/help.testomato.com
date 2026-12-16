@@ -1,8 +1,6 @@
 ---
 title: CSRF protection
 slug: checks/CSRF-protection
-sidebar:
-  order: 5
 ---
 ## Testomato & CSRF protection
 

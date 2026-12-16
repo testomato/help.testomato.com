@@ -1,7 +1,5 @@
 ---
 title: JSON-LD checks
-sidebar:
-  order: 8
 ---
 Testomato can monitor structured data values embedded in `<script type="application/ld+json">` blocks on any page.
 Select a preset check from the rule picker, then provide an assertion value; Testomato extracts the matching property and applies a string operator against it.

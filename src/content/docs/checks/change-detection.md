@@ -2,7 +2,6 @@
 title: Change detection
 sidebar:
   label: Change detection
-  order: 10
 ---
 
 The **is unchanged** operator tells you when a value on the page changes, such as the title, the `<h1>`, the canonical link or the robots meta tag. You don't type the expected value. Testomato remembers the value it found and alerts you when a later run finds a different one.
