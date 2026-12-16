@@ -31,7 +31,7 @@ If you reach the limit, you will not be able to create additional status pages, 
 
 ## Create a status page
 
-You need the **Edit Project Settings** permission on the project.
+You need the **Edit Project Settings** [permission](/account/roles-and-permissions/) on the project.
 
 1. Open **Status Pages** in the left menu.
 2. Click **Create status page**.
