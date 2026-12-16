@@ -1,7 +1,5 @@
 ---
 title: Content Security Policy checks
-sidebar:
-  order: 7
 ---
 Testomato supports two check types for monitoring your `Content-Security-Policy` response header.
 

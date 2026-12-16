@@ -2,7 +2,6 @@
 title: XPath checks
 sidebar:
   label: XPath checks
-  order: 9
 ---
 Testomato can run [XPath](https://developer.mozilla.org/en-US/docs/Web/XML/XPath) expressions against a page's HTML.
 Select the **HTML Source Code** check type, then choose the **matches XPath** operator and enter your expression as the check value.

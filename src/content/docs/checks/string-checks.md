@@ -2,7 +2,6 @@
 title: String checks
 sidebar:
   label: String checks
-  order: 1
 ---
 Testomato allows you to create string checks for two types of page content. Those simple checks can be created for:
 

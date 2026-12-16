@@ -1,7 +1,5 @@
 ---
 title: Common Server Errors
-sidebar:
-  order: 4
 ---
 [Testomato](https://testomato.com) is sensitive to **Common Server Error Messages**. They are a marker
 for us to indicate that something is broken on your website.

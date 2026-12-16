@@ -2,7 +2,6 @@
 title: Check Redirect Location
 sidebar:
   label: Redirect check
-  order: 3
 ---
 ### Check Redirect Location
 

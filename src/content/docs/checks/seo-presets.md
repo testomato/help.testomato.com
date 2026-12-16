@@ -2,7 +2,6 @@
 title: SEO presets
 sidebar:
   label: SEO presets
-  order: 6
 ---
 
 An SEO preset fills the rules with a curated on-page SEO audit in one click. Testomato offers two presets:

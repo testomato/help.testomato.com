@@ -2,7 +2,7 @@
 title: API tokens
 description: Create, use and revoke tokens for the Testomato API.
 sidebar:
-  order: 2
+  order: 3
 ---
 An API token lets scripts, CI pipelines and other tools use the [Testomato API](/api/) on your behalf.
 

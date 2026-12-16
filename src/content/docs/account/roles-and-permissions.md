@@ -2,7 +2,7 @@
 title: Roles and permissions
 description: Invite people to a Testomato project, choose what each of them can do, and create custom roles.
 sidebar:
-  order: 4
+  order: 2
 ---
 A role decides what a member can do in a project. Each member has a role in each project, so the same person can be an admin in one project and a guest in another.
 

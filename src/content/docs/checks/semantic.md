@@ -2,7 +2,6 @@
 title: Semantic checks
 sidebar:
   label: Semantic checks
-  order: 2
 ---
 Testomato can check some basics [metadata](https://developer.mozilla.org/en-US/docs/Glossary/Metadata) or semantic tags inside HTML `<head>` tag. 
 
