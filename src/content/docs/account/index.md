@@ -12,6 +12,8 @@ https://testomato.com/forgot-password
 
 Changing or resetting your password revokes all your [personal access tokens](/account/api-tokens/).
 
+To check recent sign-ins and changes to your account, see the [activity report](/account/activity-report/).
+
 ## How can I delete Testomato Account?
 
 If you're considering **deleting your Testomato account**, we'd love the 
