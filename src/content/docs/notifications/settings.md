@@ -26,6 +26,8 @@ You can change the same settings for a single project under **Notifications** in
 - **Errors only** (the default) — hard failures such as downtime, error responses or missing content.
 - **Errors + warnings** — also timeouts and slow responses, before they become hard errors.
 
+Each member of a project sets their own alerts. For example, an on-call engineer can get only errors through PagerDuty, while the developer who maintains the site gets errors and warnings by Slack and email.
+
 ## Alert delay
 
 Short outages that fix themselves don't need to wake anyone. **Alert delay** sets how long an incident must last before Testomato notifies you: any length, 5, 10 or 20 minutes. It applies to every channel and every project.
