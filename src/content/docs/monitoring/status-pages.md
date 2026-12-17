@@ -2,7 +2,7 @@
 title: Status pages
 description: Publish a public page with a website's current status, 90-day uptime, active incidents and scheduled maintenance.
 sidebar:
-  order: 3
+  order: 5
 ---
 A status page is a public page at `https://testomato.com/status/<address>`. It shows a website's current status, its uptime for the last 90 days, the checks you choose, active incidents and scheduled maintenance.
 

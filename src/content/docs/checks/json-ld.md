@@ -108,7 +108,7 @@ The rule picker includes pre-built presets for the most common fields.
 |---|---|---|
 | `JSON-LD: BreadcrumbList: itemListElement` | contains `Home` | Breadcrumb items include a home entry |
 
-## Resources
+## Further reading
 
 - [Monitoring JSON-LD Structured Data](https://testomato.com/blog/json-ld-monitoring/) — background, examples, and what to monitor first
 - [Google Rich Results Test](https://search.google.com/test/rich-results) — check eligibility for rich results

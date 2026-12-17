@@ -9,7 +9,7 @@ In order to monitor your website, Testomato downloads and scans your HTML code i
 
 Testomato downloads your HTML source code in order to run checks, but it does not execute any of the JavaScript on your website. This means that while we can catch errors in your UI just like a common user would, we do not run your website in a browser and are unable to find problems that may occur across different browsers.
 
-### What Does Testomato Do?
+## What Does Testomato Do?
 
 Modern websites require many complex and critical actions to work correctly. Most of the time everything works great, but even if your website is available, there may be parts that are slow or broken. And these problems can sometimes take days, or even weeks, to find.
 
@@ -39,6 +39,6 @@ For definitions of terminology used across the UI and API reference, [see the Gl
 
 If you would like to participate in the future development of our roadmap, please don't be shy! We'd love to hear your suggestions: support@testomato.com.
 
-### Further reading
+## Further reading
 
 * [What is Website Monitoring?](https://testomato.com/blog/what-is-website-monitoring/)
