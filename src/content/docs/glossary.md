@@ -13,7 +13,7 @@ See: [Groups](/monitoring/groups/), [Project Groups](/api/operations/project-gro
 
 ## Check
 
-**Definition**: A single monitoring action that evaluates a condition (for example, an HTTP check or Redirect check).
+**Definition**: A URL that Testomato downloads on every run, together with the rules it verifies about the response.
 
 API schemas and paths sometimes refer to this entity as `Test`. When reading API reference pages, treat `Test` as equivalent to `Check`.
 
@@ -21,13 +21,19 @@ See: [Get test](/api/operations/get-test/), [Project results](/api/operations/pr
 
 ## Rule
 
-**Definition**: Evaluation or threshold parameters applied to a Check/Test (for example, HTML title tag matches "some pattern").
+**Definition**: One condition that Testomato verifies on every run, made of a type, an operator and a value (for example, `HTML Title Tag contains Testomato`). Checks, groups and templates can all have rules.
 
 See: [Get test](/api/operations/get-test/)
 
+## Template
+
+**Definition**: A saved set of rules that you can apply to checks in any of your projects. Templates belong to your account, not to a project.
+
+See: [Templates](/monitoring/templates/)
+
 ## Project
 
-**Definition**: The top-level entity containing Groups/Areas and Checks/Tests.
+**Definition**: One monitored website, with its groups, checks and settings. Each project has its own members and monitoring interval.
 
 See: [Get project](/api/operations/get-project/)
 
