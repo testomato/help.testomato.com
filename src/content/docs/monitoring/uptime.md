@@ -43,6 +43,6 @@ A location close to your server or to your visitors shortens the network route, 
 
 Testomato is continuously adding monitoring locations to reduce the influence of any single connection on your results. If you are seeing frequent false timeouts, this may improve over time as additional locations are added.
 
-### Further reading
+## Further reading
 
 * [What is Uptime Monitoring?](https://testomato.com/blog/what-is-uptime-monitoring/)

@@ -62,7 +62,7 @@ Add these once you're confident in your baseline:
 | `CSP: base-uri` equals `'self'` | Base tag injection is blocked |
 | `CSP: upgrade-insecure-requests` matches `.*` | Mixed content is upgraded automatically |
 
-## Resources
+## Further reading
 
 - [How to Monitor Your Content-Security-Policy](https://testomato.com/blog/content-security-policy-monitoring/) — background, examples, and starter recipes
 - [MDN: Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) — full directive reference

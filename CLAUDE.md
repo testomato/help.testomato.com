@@ -52,3 +52,5 @@ The sidebar is defined explicitly in `astro.config.mjs`. Groups (Account, Billin
 Starlight requires `title` on every page. `sidebar.label` overrides the sidebar text, `sidebar.order` sets position, `sidebar.hidden` keeps a page out of the tree, and `slug` overrides the URL — `checks/csrf-protection.md` uses it to keep serving the historic `/checks/CSRF-protection`.
 
 Asides use Starlight's four types: `:::note`, `:::tip`, `:::caution`, `:::danger` (with an optional `[Custom title]`). Docusaurus's `:::info`, `:::warning` and `:::important` do not exist here.
+
+External articles that support a page go in a `## Further reading` list at the end of the page, not inline. Keep an inline link only where it explains a term in place.

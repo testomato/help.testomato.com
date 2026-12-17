@@ -99,7 +99,7 @@ is to regenerate it after each successful validation.
 However, doing so will invalidate every previous token, which can negatively
 impact the experience of users who browse multiple tabs simultaneously.
 
-## Resources
+## Further reading
 
 * [Cross-site request forgeries](https://en.wikipedia.org/wiki/Cross-site_request_forgery)
 * [CSRF Protection with Laravel](https://laravel.com/docs/8.x/csrf#csrf-explanation)

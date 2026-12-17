@@ -39,6 +39,6 @@ For definitions of terminology used across the UI and API reference, [see the Gl
 
 If you would like to participate in the future development of our roadmap, please don't be shy! We'd love to hear your suggestions: support@testomato.com.
 
-### Further reading
+## Further reading
 
 * [What is Website Monitoring?](https://testomato.com/blog/what-is-website-monitoring/)
