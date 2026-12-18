@@ -2,7 +2,7 @@
 title: Post-quantum encryption
 description: What the post-quantum check of a Testomato project means, why it matters now and how to turn on a post-quantum key exchange on your server.
 sidebar:
-  order: 6
+  order: 7
 ---
 Once a day, Testomato checks whether your website negotiates a **post-quantum key exchange** when a browser connects to it. Encrypted traffic protected by a classical key exchange can be recorded today and decrypted later, once quantum computers are able to break it. A post-quantum key exchange closes that gap.
 
@@ -11,7 +11,11 @@ The check is informational. It never sends an alert, and a site that is not post
 ## Where to find the result
 
 - **Security tab → Post-quantum encryption**: the result explained, what to do about it and when the site was last checked.
-- **Checks page → SSL certificate card**: one line, **Post-quantum encryption** (green) or **Not post-quantum yet** (amber), which links to the Security tab.
+- **Checks page → SSL certificate card**: one line, **Post-quantum encryption** (green) or **Not post-quantum yet** (red), which links to the Security tab.
+
+![The Post-quantum encryption card on the Security tab showing a post-quantum key exchange](/img/monitoring/post-quantum/security-tab-card.png)
+
+![The Post-quantum encryption card on the Security tab showing Not post-quantum yet](/img/monitoring/post-quantum/security-tab-card-not-yet.png)
 
 If security monitoring is turned off for the project, the Security tab is hidden and the SSL certificate card shows the line without the link.
 

@@ -54,3 +54,5 @@ Starlight requires `title` on every page. `sidebar.label` overrides the sidebar 
 Asides use Starlight's four types: `:::note`, `:::tip`, `:::caution`, `:::danger` (with an optional `[Custom title]`). Docusaurus's `:::info`, `:::warning` and `:::important` do not exist here.
 
 External articles that support a page go in a `## Further reading` list at the end of the page, not inline. Keep an inline link only where it explains a term in place.
+
+When the MCP server can work with a page's feature, the page gets a `## <Task> with an AI assistant` section near the end, above `## Further reading`. It is one paragraph that starts "An AI assistant connected to the [MCP server](/mcp/) can" and names what the assistant can do, for example `monitoring/templates.md`.
