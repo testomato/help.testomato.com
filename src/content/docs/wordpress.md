@@ -31,7 +31,7 @@ The plugin only runs in `wp-admin`. It adds nothing to your front-end pages — 
 
 ## Connecting your site
 
-![The Testomato Monitoring connect form in WordPress settings](/img/wordpress/connect.png)
+<img src="/img/wordpress/connect.png" width="700" height="324" alt="The Testomato Monitoring connect form in WordPress settings">
 
 1. The **Your email** field is pre-filled with your WordPress administration email. Change it if you want the Testomato account to live under a different address.
 2. Click **Connect**.
@@ -39,11 +39,9 @@ The plugin only runs in `wp-admin`. It adds nothing to your front-end pages — 
 4. If the address already has a Testomato account, the plugin says so straight away and offers **Reconnect with API token** — see [Already have a Testomato account?](#already-have-a-testomato-account) below.
 5. The page reloads with the connected view.
 
-That is the whole setup for a new account: nothing to copy and no password to choose. The emailed code only confirms your email address during sign-up — it is not a sign-in code, and it cannot sign an account in. The one case that does need a **Testomato API token** is connecting an account you already have.
-
 ### What happens when you connect
 
-- A Testomato account is created for the email address you entered — or, if that address already has one, the existing account is used once you paste its API token.
+- A Testomato account is created for the email address you entered, or [an existing one is used](#already-have-a-testomato-account).
 - A project is created for this site's home URL — or, when the account already has a project for this site, that project is adopted instead of a duplicate being created.
 - Testomato reads your homepage and suggests the key pages worth monitoring; those URLs are added to the project as tests.
 - When WooCommerce is active, the **cart** and **checkout** URLs are added as well.
@@ -53,18 +51,21 @@ That is the whole setup for a new account: nothing to copy and no password to ch
 
 That is a normal case, not a failure. When the address you enter is already registered with Testomato, the plugin recognises it immediately and does **not** email a code — codes only confirm the address of a new sign-up and can never sign an existing account in. A **Reconnect an existing account** section appears on the settings page instead:
 
-1. In Testomato, open **account settings → API token** and copy the token.
-2. Paste it into the plugin's **Testomato API token** field and click **Reconnect with API token**.
+1. In Testomato, open **account settings → API & access**.
+2. Enter a **Token name** you will recognise, such as the site name, preferably set **Token lifetime** to **No expiration**, and click **Create token**. See [API tokens](/account/api-tokens/#create-a-personal-access-token) for screenshots of these steps.
+3. Copy the token, paste it into the plugin's **Testomato API token** field and click **Reconnect with API token**.
 
-What happens next depends on what the account already holds:
+What the plugin does next depends on the projects already in the account:
 
-- **No project for this site** — the site is added as a new project, exactly as a fresh sign-up would be.
-- **One project already matches this site** — that project is adopted with its full history; no duplicate is created and nothing inside it is changed.
-- **Two or more projects match** — the plugin stops and names the candidates rather than guessing. Remove the duplicates in Testomato, or connect the site from the project you want to keep, and try again.
+| The account has | The plugin |
+| --- | --- |
+| No project for this site | Adds the site as a new project |
+| One project for this site | Uses that project and its history, unchanged |
+| Two or more projects for this site | Stops and lists them. Remove the duplicates in Testomato and try again |
 
 :::caution
 
-Two things to know before you reconnect. The token from account settings is only valid for about an hour, so copy it and paste it into WordPress right away. And connecting this way issues this site its own long-lived token, which **replaces the account's previous API token** — any script or integration still using the old token stops working until you give it the new one from account settings.
+The site keeps using the token you paste. If the token expires or you revoke it, the dashboard widget stops working until you paste a new one.
 
 :::
 
@@ -72,25 +73,15 @@ Two things to know before you reconnect. The token from account settings is only
 
 ![The Testomato Monitoring settings page after connecting](/img/wordpress/connected.png)
 
-Once the site is connected, **Settings → Testomato Monitoring** shows:
-
-- **Open Testomato dashboard** — a one-click link that signs you in to your Testomato project without a password.
-- **What we monitor** — a summary of what the project checks.
-- **Disconnect** — see [Disconnecting](#disconnecting-the-site) below.
+Once the site is connected, **Settings → Testomato Monitoring** shows a summary of what the project checks, an **Open Testomato dashboard** link that signs you in to your project without a password, and a **Disconnect** button (see [Disconnecting](#disconnecting-the-site)).
 
 ## The dashboard widget
 
-![The Testomato Monitoring dashboard widget showing the project row, 7-day uptime, the 24-hour response-time trend and the list of checks](/img/wordpress/widget.png)
+<img src="/img/wordpress/widget.png" width="300" height="491" alt="The Testomato Monitoring dashboard widget showing the project row, 7-day uptime, the 24-hour response-time trend and the list of checks">
 
-The plugin adds a **Testomato Monitoring** widget to the main WordPress dashboard. From top to bottom it shows:
+The plugin adds a **Testomato Monitoring** widget to the WordPress dashboard. It shows the project's 7-day uptime, 24-hour response time and the status of each check, with links to the project in Testomato. The refresh icon fetches the latest status immediately.
 
-- **Project** — the project row, with a trial badge such as _Trial ends in 6 days_ and plain text links to **Checks**, **Reports**, **Settings** and **Dashboard** in Testomato. The refresh icon in the heading row re-fetches the status immediately instead of waiting for the cached value to expire.
-- **Uptime · last 7 days** — a large uptime percentage plus one colour-coded bar per day, so an incident from earlier in the week is still visible.
-- **Response time · 24h** — an interactive trend line with the average response time over the last day, drawn in the Testomato dashboard's own colours.
-- **Checks** — a summary line such as _1 of 6 checks failing_, followed by the individual checks, each with a status dot and, when it is failing, the reason — for example _Favicon — Page not found (status 404)_.
-- **Set up Slack alerts →** — a link to the Slack notification settings in Testomato.
-
-Status values are cached for a few minutes so that opening the dashboard never waits on a network round trip. The charts are drawn with a copy of [Chart.js](https://www.chartjs.org/) 4.5.1 bundled inside the plugin — no CDN is contacted from your admin.
+Status values are cached for a few minutes. The charts use a copy of [Chart.js](https://www.chartjs.org/) bundled in the plugin, so no CDN is contacted from your admin.
 
 If you don't want the widget, use the **Screen Options** menu at the top of the WordPress dashboard and untick **Testomato Monitoring**.
 
@@ -98,11 +89,11 @@ If you don't want the widget, use the **Screen Options** menu at the top of the 
 
 The plugin bootstraps the project; everything after that is managed in Testomato. Click **Open Testomato dashboard** and you can:
 
-- add or remove monitored URLs, including pages behind a login;
-- define the text, HTML, headers or [structured data](/checks/json-ld/) that must be present on a page — see [Checks](/checks/string-checks/);
-- set response-time thresholds and the check interval;
-- choose where alerts go — email, Slack, webhooks and the other [notification channels](/notifications/channels/);
-- invite colleagues to the project.
+- Add or remove monitored URLs, including pages behind a login.
+- Define the text, HTML, headers or [structured data](/checks/json-ld/) that must be present on a page — see [Checks](/checks/string-checks/).
+- Set response-time thresholds and the check interval.
+- Choose where alerts go — email, Slack, webhooks and the other [notification channels](/notifications/channels/).
+- Invite colleagues to the project.
 
 Changes made in the dashboard are not written back to WordPress. The plugin reads status only.
 
@@ -112,7 +103,7 @@ Go to **Settings → Testomato Monitoring** and click **Disconnect**.
 
 This removes the stored tokens from this WordPress installation. **Your Testomato project is not deleted** — it stays in your account with its full history and keeps monitoring the site. To stop monitoring entirely, delete the project in the Testomato dashboard as well.
 
-Deleting the plugin removes every option it created (all `testomato_monitoring_*` options, including any left by older versions under the former `testomato_monitor_*` prefix, and the cached status values). Deactivating alone leaves them in place, so you can reactivate without connecting again.
+Deleting the plugin removes every option it created, including the cached status values. Deactivating alone leaves them in place, so you can reactivate without connecting again.
 
 ## What the plugin sends to Testomato
 
@@ -128,7 +119,7 @@ The plugin contacts the Testomato API at `https://testomato.com/api` and sends:
 
 **No content of your posts, users, comments or media is ever sent.** Testomato then crawls the public pages of your site from its own servers, the same way a search-engine crawler does — see [TestomatoBot](/bot/about/).
 
-The tokens returned by the API are stored in the WordPress options table under the `testomato_monitoring_` prefix.
+The tokens the site uses, including a pasted Testomato API token, are stored in the WordPress options table under the `testomato_monitoring_` prefix.
 
 Service terms: [testomato.com/terms-of-service](https://testomato.com/terms-of-service) · Privacy policy: [testomato.com/privacy-policy](https://testomato.com/privacy-policy)
 
@@ -138,17 +129,13 @@ Service terms: [testomato.com/terms-of-service](https://testomato.com/terms-of-s
 
 Testomato validates the URL by fetching it before creating the project, so the site must be reachable from the public internet. A site on `localhost`, on a private IP range, behind basic auth or behind a firewall that blocks unknown crawlers cannot be connected. Allow [TestomatoBot](/bot/firewall/) through and try again — Wordfence and Cloudflare are the usual culprits.
 
-### The email address already has a Testomato account
-
-Not a problem — the plugin detects it before anything else happens and offers **Reconnect with API token**. Paste the token from **account settings → API token** in Testomato; see [Already have a Testomato account?](#already-have-a-testomato-account) above. No code is emailed in this case, so do not wait for one.
-
 ### The API token is refused
 
-Tokens from the account settings page expire after about an hour, so one copied earlier in the day no longer works. Copy a fresh token and paste it into WordPress straight away. If the plugin instead reports that several projects match this site, remove the duplicates in Testomato first — it will not choose between them for you.
+The plugin refuses expired and revoked tokens. It also refuses short-lived sign-in tokens from `/api/authenticate`. Create a new token under **account settings → API & access**, preferably with **No expiration**, and paste that one.
 
 ### The one-time code never arrives
 
-The code is only sent when the address is signing up for a brand-new Testomato account; an address that already has an account is sent to the API token path instead. If you are signing up, check the spam folder first. The code is sent to the exact address in the **Your email** field, which may differ from the address you expected if your WordPress administration email was changed. Codes are short-lived; click **Connect** again to get a new one.
+The code is only sent when signing up for a new Testomato account. Check the spam folder first. The code is sent to the exact address in the **Your email** field, which may differ from the address you expected if your WordPress administration email was changed. Codes are short-lived; click **Connect** again to get a new one.
 
 ### The widget shows "no data yet"
 
@@ -156,11 +143,7 @@ The first check results need a few minutes to appear after connecting. If the wi
 
 ### The widget reports a problem but the site looks fine
 
-Testomato tests from outside your network, so it sees what an external visitor sees — including latency, geo-blocking and rate limiting that never affect you locally. [Why does Testomato say my site is down when it's not?](/monitoring/uptime/) covers the usual causes.
-
-### The status is stale
-
-Status is cached for a few minutes. Use the refresh button in the widget to fetch it immediately.
+Testomato tests from outside your network, so it sees what an external visitor sees — including latency, geo-blocking and rate limiting that never affect you locally. [Why does Testomato say my site is down when it's not?](/monitoring/uptime/#why-does-testomato-say-my-site-is-down-when-its-not) covers the usual causes.
 
 ## Getting help
 
