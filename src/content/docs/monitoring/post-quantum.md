@@ -2,7 +2,7 @@
 title: Post-quantum encryption
 description: What the post-quantum check of a Testomato project means, why it matters now and how to turn on a post-quantum key exchange on your server.
 sidebar:
-  order: 6
+  order: 7
 ---
 Once a day, Testomato checks whether your website negotiates a **post-quantum key exchange** when a browser connects to it. Encrypted traffic protected by a classical key exchange can be recorded today and decrypted later, once quantum computers are able to break it. A post-quantum key exchange closes that gap.
 
