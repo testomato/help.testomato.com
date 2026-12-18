@@ -11,7 +11,11 @@ The check is informational. It never sends an alert, and a site that is not post
 ## Where to find the result
 
 - **Security tab → Post-quantum encryption**: the result explained, what to do about it and when the site was last checked.
-- **Checks page → SSL certificate card**: one line, **Post-quantum encryption** (green) or **Not post-quantum yet** (amber), which links to the Security tab.
+- **Checks page → SSL certificate card**: one line, **Post-quantum encryption** (green) or **Not post-quantum yet** (red), which links to the Security tab.
+
+![The Post-quantum encryption card on the Security tab showing a post-quantum key exchange](/img/monitoring/post-quantum/security-tab-card.png)
+
+![The Post-quantum encryption card on the Security tab showing Not post-quantum yet](/img/monitoring/post-quantum/security-tab-card-not-yet.png)
 
 If security monitoring is turned off for the project, the Security tab is hidden and the SSL certificate card shows the line without the link.
 
