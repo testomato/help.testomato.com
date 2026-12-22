@@ -22,32 +22,18 @@ Reach for XPath when the check depends on structure or count, not just content.
 String and regex checks only see the page as flat text — they can match a substring or pattern, but they can't count
 elements, filter by attribute, or reason about a tag's position. XPath can:
 
-- **Count elements** — e.g. assert there's exactly one `<h1>`, or zero images missing `alt` text
+- **Count elements** — e.g. assert there's exactly one meta description, or at least three links in the navigation
 - **Filter by attribute** — select elements that have (or lack) a given attribute
 - **Select by relationship** — e.g. "the `<td>` right after the one containing `Pro`"
 
 That's what makes XPath checks resilient to copy changes — the check targets the element, not the wording. If you just
 need to confirm a string is present or absent, a [string check](/checks/string-checks/) is simpler and enough.
 
+:::tip
+You don't need XPath to count `<h1>` elements, limit the length of a title, meta description or `<h1>`, or find images with no `alt` attribute. There are [built-in rules](/checks/semantic/) for these.
+:::
+
 ## Use Cases
-
-### Duplicate or missing H1
-
-A page should have exactly one `<h1>`, giving it a single clear topic for both readers and search engines:
-
-```
-count(//h1)=1
-```
-
-You can also assert an optimal H1 length with `string-length()` — SEO guidance generally recommends 50–60 characters
-so the heading isn't truncated in search results:
-
-```
-string-length(//h1) >= 50 and string-length(//h1) <= 60
-```
-
-For example, our own [pricing page](https://testomato.com/pricing/) H1 — "Simple, transparent pricing for every
-team" — is 42 characters, so this check would currently fail there.
 
 ### Duplicate meta description
 
@@ -59,12 +45,14 @@ count(//meta[@name="description"])=1
 
 ### Missing or empty img alt
 
-All non-decoratieve `<img>` tags should have a non-empty `alt` attribute, for SEO and accessibility (screen readers rely on it, and Google
+All non-decorative `<img>` tags should have a non-empty `alt` attribute, for SEO and accessibility (screen readers rely on it, and Google
 indexes it for image search):
 
 ```
 count(//img[not(@alt) or @alt=''])=0
 ```
+
+This also fails on decorative images, where `alt=""` is correct. To find only images with no `alt` attribute, use the **Images Without alt Attribute** [rule](/checks/semantic/#image-alt-attributes).
 
 You can combine this with `contains()` or `string-length()` to also assert a specific image's alt text includes a
 keyword, or falls within a length range.

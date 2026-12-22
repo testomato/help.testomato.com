@@ -41,5 +41,5 @@ You can debug your regex with https://www.phpliveregex.com/ or https://phphub.ne
   head, scripts etc.) and then apply all your checks. 
 
 :::note
-Need to check structure or counts instead of text — e.g. exactly one `<h1>`, or every `<img>` has `alt` text? See [XPath checks](/checks/xpath/).
+To check the title, headings, meta tags or image `alt` attributes, see [SEO and social tags](/checks/semantic/). For other checks of page structure or element counts, see [XPath checks](/checks/xpath/).
 :::
