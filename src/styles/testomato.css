@@ -17,44 +17,44 @@
 /* Dark (Starlight's base theme) */
 :root,
 :root[data-theme='dark'] {
-	--sl-color-white: #ffffff;
-	--sl-color-gray-1: #f3f4f6; /* --fg1  */
-	--sl-color-gray-2: #c4c9d2; /* --fg2, body text */
-	--sl-color-gray-3: #8b92a0; /* --fg3, muted text */
-	--sl-color-gray-4: #374151; /* gray-700, borders */
-	--sl-color-gray-5: #1f2937; /* --bg-inset, inline code */
-	--sl-color-gray-6: #111827; /* --bg-alt, nav + sidebar */
-	--sl-color-black: #0b0f14; /* --bg, slate-950 */
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #f3f4f6; /* --fg1  */
+  --sl-color-gray-2: #c4c9d2; /* --fg2, body text */
+  --sl-color-gray-3: #8b92a0; /* --fg3, muted text */
+  --sl-color-gray-4: #374151; /* gray-700, borders */
+  --sl-color-gray-5: #1f2937; /* --bg-inset, inline code */
+  --sl-color-gray-6: #111827; /* --bg-alt, nav + sidebar */
+  --sl-color-black: #0b0f14; /* --bg, slate-950 */
 
-	--sl-color-accent-low: #5f1c16; /* tomato-800 */
-	--sl-color-accent: #e45f50; /* tomato-400, matches --link-hover */
-	--sl-color-accent-high: #f4a89f; /* tomato-200, link + active nav text */
+  --sl-color-accent-low: #5f1c16; /* tomato-800 */
+  --sl-color-accent: #e45f50; /* tomato-400, matches --link-hover */
+  --sl-color-accent-high: #f4a89f; /* tomato-200, link + active nav text */
 }
 
 /* Light */
 :root[data-theme='light'] {
-	--sl-color-white: #111827; /* strongest text */
-	--sl-color-gray-1: #1f2937;
-	--sl-color-gray-2: #374151; /* body text */
-	--sl-color-gray-3: #4b5563;
-	--sl-color-gray-4: #9ca3af; /* muted text */
-	--sl-color-gray-5: #d1d5db; /* borders */
-	--sl-color-gray-6: #e5e7eb; /* hairlines, inline code */
-	--sl-color-gray-7: #f8f9fa; /* --bg-alt, nav */
-	--sl-color-black: #ffffff; /* page background */
+  --sl-color-white: #111827; /* strongest text */
+  --sl-color-gray-1: #1f2937;
+  --sl-color-gray-2: #374151; /* body text */
+  --sl-color-gray-3: #4b5563;
+  --sl-color-gray-4: #9ca3af; /* muted text */
+  --sl-color-gray-5: #d1d5db; /* borders */
+  --sl-color-gray-6: #e5e7eb; /* hairlines, inline code */
+  --sl-color-gray-7: #f8f9fa; /* --bg-alt, nav */
+  --sl-color-black: #ffffff; /* page background */
 
-	--sl-color-accent-low: #fdecea; /* tomato-50 */
-	--sl-color-accent: #d94839; /* tomato-500, the brand primary */
-	--sl-color-accent-high: #8f2b22; /* tomato-700 */
+  --sl-color-accent-low: #fdecea; /* tomato-50 */
+  --sl-color-accent: #d94839; /* tomato-500, the brand primary */
+  --sl-color-accent-high: #8f2b22; /* tomato-700 */
 
-	/*
+  /*
 	 * Starlight points link and active-nav text at `accent` in light mode, but
 	 * tomato-500 on white is 4.25:1 -- fine for buttons and other large or
 	 * non-text elements, short of the 4.5:1 that body-size text needs. Keep the
 	 * brand primary as the accent surface and take text one step darker
 	 * (tomato-600, 5.74:1).
 	 */
-	--sl-color-text-accent: #b8392c;
+  --sl-color-text-accent: #b8392c;
 }
 
 /*
@@ -64,9 +64,9 @@
  * device already has, so leave `--sl-font` and `--sl-font-mono` untouched.
  */
 :root {
-	/* Starlight's own token; 45rem (720px) by default. The screenshots in these
+  /* Starlight's own token; 45rem (720px) by default. The screenshots in these
 	   docs are wide, so give them more room. */
-	--sl-content-width: 960px;
+  --sl-content-width: 960px;
 }
 
 /*
@@ -77,9 +77,9 @@
  * and `:::important`, danger red.
  */
 .starlight-aside--tip {
-	--sl-color-asides-text-accent: var(--sl-color-green-high);
-	--sl-color-asides-border: var(--sl-color-green);
-	background-color: var(--sl-color-green-low);
+  --sl-color-asides-text-accent: var(--sl-color-green-high);
+  --sl-color-asides-border: var(--sl-color-green);
+  background-color: var(--sl-color-green-low);
 }
 
 /*
@@ -100,15 +100,15 @@
 /* Panels: hairline instead of fill, and nested panels lose their frame entirely
    so nesting reads as indentation rather than another box. */
 .sl-markdown-content .sl-openapi-section-panel {
-	background-color: transparent;
-	border: 1px solid var(--sl-color-hairline);
-	border-radius: 0.5rem;
+  background-color: transparent;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.5rem;
 }
 
 .sl-markdown-content .sl-openapi-section-panel .sl-openapi-section-panel {
-	border: 0;
-	border-radius: 0;
-	padding: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
 }
 
 /* Section titles: the plugin asks for h2/h3, which is prose scale -- 35px and
@@ -117,41 +117,41 @@
    because Starlight wraps each one in `.sl-heading-wrapper`, so they are not
    direct children of the section. */
 .sl-markdown-content h2.sl-openapi-heading {
-	font-size: var(--sl-text-h4);
+  font-size: var(--sl-text-h4);
 }
 
 .sl-markdown-content :is(h3, h4, h5).sl-openapi-heading {
-	font-size: var(--sl-text-h5);
+  font-size: var(--sl-text-h5);
 }
 
 /* Types read as links when they carry the accent colour. They are code, so give
    them the code treatment and let the accent mean "link" again. */
 .sl-markdown-content .sl-openapi-type {
-	color: var(--sl-color-gray-2);
-	font-family: var(--sl-font-mono, monospace);
-	font-size: var(--sl-text-code-sm);
-	font-weight: 400;
+  color: var(--sl-color-gray-2);
+  font-family: var(--sl-font-mono, monospace);
+  font-size: var(--sl-text-code-sm);
+  font-weight: 400;
 }
 
 /* `default: …`, `nullable`, `>= 3 characters`: chips, not empty input fields. */
 .sl-markdown-content .sl-openapi-tag {
-	background-color: var(--sl-color-gray-6);
-	border: 0;
-	border-radius: 0.25rem;
-	color: var(--sl-color-gray-2);
-	font-family: var(--sl-font-mono, monospace);
-	padding-block: 0.1rem;
+  background-color: var(--sl-color-gray-6);
+  border: 0;
+  border-radius: 0.25rem;
+  color: var(--sl-color-gray-2);
+  font-family: var(--sl-font-mono, monospace);
+  padding-block: 0.1rem;
 }
 
 /* The media-type row is a label, not a control. */
 .sl-markdown-content .sl-openapi-content-picker-select-value,
 .sl-markdown-content .sl-openapi-content-picker-select select {
-	background-color: transparent;
-	border: 0;
-	border-bottom: 1px solid var(--sl-color-hairline);
-	font-family: var(--sl-font-mono, monospace);
-	font-size: var(--sl-text-sm);
-	padding-inline-start: 0;
+  background-color: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--sl-color-hairline);
+  font-family: var(--sl-font-mono, monospace);
+  font-size: var(--sl-text-sm);
+  padding-inline-start: 0;
 }
 
 /* Example code blocks: the plugin overrides Expressive Code's own background
@@ -160,8 +160,8 @@
    leaves those blocks two steps darker than every other code block on the site.
    Hand them back to Expressive Code's variables. */
 .sl-markdown-content .sl-openapi-example div.expressive-code .frame pre {
-	background-color: var(--ec-frm-edBg);
-	border: 1px solid var(--ec-brdCol);
+  background-color: var(--ec-frm-edBg);
+  border: 1px solid var(--ec-brdCol);
 }
 
 /* The rule down the left of a schema's key list is gray-4 (#9ca3af), several
@@ -169,135 +169,137 @@
    against the panel. Same hairline as everything else. Scoped to the API
    sections so `<details>` in prose keeps Starlight's own treatment. */
 .sl-markdown-content .sl-openapi-section details {
-	border-inline-start-color: var(--sl-color-hairline);
+  border-inline-start-color: var(--sl-color-hairline);
 }
 
 /* Opt-in frame for UI screenshots: wrap the Markdown image in
    <div class="screenshot"> (blank lines inside) so it reads as a picture of
    the app, not live UI. */
 .sl-markdown-content .screenshot {
-	max-width: 28rem;
-	padding: 0.75rem;
-	border: 1px solid var(--sl-color-hairline-shade);
-	border-radius: 0.5rem;
-	background-color: var(--sl-color-bg-nav);
+  max-width: 28rem;
+  padding: 0.75rem;
+  border: 1px solid var(--sl-color-hairline-shade);
+  border-radius: 0.5rem;
+  background-color: var(--sl-color-bg-nav);
 }
 
 .sl-markdown-content .screenshot p {
-	margin: 0;
+  margin: 0;
 }
 
 .sl-markdown-content .screenshot img {
-	display: block;
-	border-radius: 0.25rem;
+  display: block;
+  border-radius: 0.25rem;
 }
 
 /* Opt-in: wrap consecutive .screenshot blocks in <div class="screenshot-sequence">
    to show them as steps, with an accent arrow between them. Stacked with a
    down arrow on narrow screens, side by side with a right arrow from 50rem. */
 .sl-markdown-content .screenshot-sequence {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
 }
 
 .sl-markdown-content .screenshot-sequence > .screenshot {
-	position: relative;
-	margin: 0;
-	max-width: 28rem;
-	width: 100%;
+  position: relative;
+  margin: 0;
+  max-width: 28rem;
+  width: 100%;
 }
 
-.sl-markdown-content .screenshot-sequence > .screenshot:not(:last-child)::after {
-	content: '';
-	position: absolute;
-	top: 100%;
-	left: 50%;
-	width: 1.5rem;
-	height: 1.5rem;
-	margin: 0.5rem 0 0 -0.75rem;
-	background-color: var(--sl-color-accent);
-	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M5 12l7 7 7-7'/%3E%3C/svg%3E")
-		center / contain no-repeat;
+.sl-markdown-content
+  .screenshot-sequence
+  > .screenshot:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0.5rem 0 0 -0.75rem;
+  background-color: var(--sl-color-accent);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M5 12l7 7 7-7'/%3E%3C/svg%3E")
+    center / contain no-repeat;
 }
 
 @media (min-width: 50rem) {
-	.sl-markdown-content .screenshot-sequence {
-		flex-direction: row;
-		align-items: center;
-	}
+  .sl-markdown-content .screenshot-sequence {
+    flex-direction: row;
+    align-items: center;
+  }
 
-	.sl-markdown-content .screenshot-sequence > .screenshot {
-		flex: 1;
-	}
+  .sl-markdown-content .screenshot-sequence > .screenshot {
+    flex: 1;
+  }
 
-	.sl-markdown-content
-		.screenshot-sequence
-		> .screenshot:not(:last-child)::after {
-		top: 50%;
-		left: 100%;
-		margin: -0.75rem 0 0 0.5rem;
-		transform: rotate(-90deg);
-	}
+  .sl-markdown-content
+    .screenshot-sequence
+    > .screenshot:not(:last-child)::after {
+    top: 50%;
+    left: 100%;
+    margin: -0.75rem 0 0 0.5rem;
+    transform: rotate(-90deg);
+  }
 }
 
 .sl-markdown-content .scroll-code .expressive-code pre {
-	max-height: 14rem;
-	overflow-y: auto;
+  max-height: 14rem;
+  overflow-y: auto;
 }
 
 /* Opt-in Yes/No table cells: write <span class="yes">Yes</span> or
    <span class="no">No</span> as the only content of a Markdown table cell and
    the whole cell is tinted. */
 .sl-markdown-content td:has(> .yes:only-child) {
-	background-color: var(--sl-color-green-low);
-	color: var(--sl-color-green-high);
-	font-weight: 600;
+  background-color: var(--sl-color-green-low);
+  color: var(--sl-color-green-high);
+  font-weight: 600;
 }
 
 .sl-markdown-content td:has(> .no:only-child) {
-	background-color: var(--sl-color-gray-6);
-	color: var(--sl-color-gray-3);
+  background-color: var(--sl-color-gray-6);
+  color: var(--sl-color-gray-3);
 }
 
 /* Opt-in color swatches for legends that explain a chart in the app: write
    <span class="swatch swatch-up"></span> before the label. The values are the
    app's own chart colors, so they stay the same in both themes. */
 .sl-markdown-content .swatch {
-	display: inline-block;
-	width: 0.85em;
-	height: 0.85em;
-	margin-inline-end: 0.4em;
-	border-radius: 0.2em;
-	vertical-align: -0.08em;
+  display: inline-block;
+  width: 0.85em;
+  height: 0.85em;
+  margin-inline-end: 0.4em;
+  border-radius: 0.2em;
+  vertical-align: -0.08em;
 }
 
 .sl-markdown-content td:has(> .swatch:first-child) {
-	white-space: nowrap;
+  white-space: nowrap;
 }
 
 .sl-markdown-content .swatch-up {
-	background-color: #00c950;
+  background-color: #00c950;
 }
 
 .sl-markdown-content .swatch-degraded {
-	background-color: #ffb900;
+  background-color: #ffb900;
 }
 
 .sl-markdown-content .swatch-down {
-	background-color: #ff2056;
+  background-color: #ff2056;
 }
 
 .sl-markdown-content .swatch-no-data {
-	background-color: #f1f5f9;
-	box-shadow: inset 0 0 0 1px var(--sl-color-gray-5);
+  background-color: #f1f5f9;
+  box-shadow: inset 0 0 0 1px var(--sl-color-gray-5);
 }
 
 .sl-markdown-content .swatch-error {
-	background-color: #ef4444;
+  background-color: #ef4444;
 }
 
 .sl-markdown-content .swatch-warning {
-	background-color: #f59e0b;
+  background-color: #f59e0b;
 }
