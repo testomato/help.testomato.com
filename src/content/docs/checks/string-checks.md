@@ -3,43 +3,38 @@ title: String checks
 sidebar:
   label: String checks
 ---
-Testomato allows you to create string checks for two types of page content. Those simple checks can be created for:
 
-1. `HTML on page` - represents raw source code that we downloaded from given URL
-2. `Text on page` - represents just readable text from given URL
+String checks look for text on a page. You add them as rules in the **Rules** card of a check or a group, with one of two rule types:
 
-![String checks](/img/checks/string-checks.png)
+- **Page Content (Text)** checks the text of the page, without HTML tags, scripts or anything in `<head>`. Use it for text your visitors should see, such as a heading or a price.
+- **HTML Source Code** checks the whole source as Testomato downloaded it. Use it for tags, attributes and scripts, such as a tracking code.
 
-Then you can use following **operators**:
+Testomato doesn't run JavaScript, so neither type finds text that a script adds in the browser.
 
-* `contains` - check that downloaded content contains given string with [substr()](https://www.php.net/manual/en/function.substr.php) PHP function
-* `does not contain` - check that content does not contain given string
-* `equals` - content is exactly same
-* `matches` - check that content match regular expression with [preg_match()](https://www.php.net/manual/en/function.preg-match.php) PHP function
-* `does not match` - check that content does not match
+## Operators
+
+- **contains** passes when the text is on the page.
+- **does not contain** passes when the text isn't on the page. Use it to catch error messages.
+- **is exactly** passes when the whole content is the same as your text, so it's best for short responses such as a plain text file.
+- **matches pattern** passes when a regular expression matches.
+- **does not match** passes when a regular expression doesn't match.
 
 :::tip
-**String checks** are case sensitive, so make sure you **PaY ClosE AtTentioN** to the text you enter.
+String checks are case sensitive, so `Add to cart` doesn't match `Add to Cart`.
 :::
 
-### How regular expressions are processed
+## Regular expressions
 
-Testomato processes and escapes all users inputs including regular expressions. We are using `{` and `}` for wrapping your
-regex and also adding the following [Pattern Modifiers](https://www.php.net/manual/en/reference.pcre.pattern.modifiers.php):
+**matches pattern** and **does not match** use PHP's [regular expression syntax](https://www.php.net/manual/en/reference.pcre.pattern.syntax.php). Enter the pattern on its own, without delimiters such as `/` around it. To ignore case, start it with `(?i)`:
 
-* `u` pattern and subject strings are treated as UTF-8. An invalid subject will cause the preg_* function to match nothing
-* `m` subject strings are treated as multi-line string
+```
+(?i)add to (cart|basket)
+```
 
-You can debug your regex with https://www.phpliveregex.com/ or https://phphub.net/regex/ 
+Testomato adds two [modifiers](https://www.php.net/manual/en/reference.pcre.pattern.modifiers.php) to every pattern: `u` for UTF-8 text, and `m`, which makes `^` and `$` match at the start and end of each line.
 
-### When to use `HTML on page` vs `Text on page`?
-
-`HTML on page` is content as downloaded from a given url, only encoded to `utf8` - it's useful for checking all content including
- HTML tags or meta information in `<head></head>`. 
- 
- `Text on page` is a subset of `HTML on page` - we just remove all markup (HTML tags,
-  head, scripts etc.) and then apply all your checks. 
+You can test a pattern at [phpliveregex.com](https://www.phpliveregex.com/).
 
 :::note
-Need to check structure or counts instead of text — e.g. exactly one `<h1>`, or every `<img>` has `alt` text? See [XPath checks](/checks/xpath/).
+To check the title, headings, meta tags or image `alt` attributes, see [SEO and social tags](/checks/semantic/). For other checks of page structure or element counts, see [XPath checks](/checks/xpath/).
 :::

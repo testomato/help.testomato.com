@@ -5,30 +5,117 @@ properties:
     default: text
     description: |
       Type of check. Accepted values:
-        - *Plain content*: text, html, status, header, location, title, meta-description
-        - *Open Graph*: meta-og:title, meta-og:description, meta-og:image, meta-og:type, meta-og:url, meta-og:site_name, meta-og:locale, meta-og:updated_time, meta-og:logo
-        - *Article*: meta-article:modified_time, meta-article:published_time, meta-article:publisher, meta-article:section, meta-article:tag
-        - *Twitter*: meta-twitter:title, meta-twitter:image, meta-twitter:description, meta-twitter:card, meta-twitter:site, meta-twitter:creator
-        - *Item prop*: meta-itemprop:name, meta-itemprop:author, meta-itemprop:description, meta-itemprop:image
-    enum: [ text, html, status, header, location, title, meta-description, meta-og:title, meta-og:description, meta-og:image, meta-og:type, meta-og:url, meta-og:site_name, meta-og:locale, meta-og:updated_time, meta-og:logo, meta-article:modified_time, meta-article:published_time, meta-article:publisher, meta-article:section, meta-article:tag, meta-twitter:title, meta-twitter:image, meta-twitter:description, meta-twitter:card, meta-twitter:site, meta-twitter:creator, meta-itemprop:name, meta-itemprop:author, meta-itemprop:description, meta-itemprop:image ]
+        - *HTML source code*: `html`, `text`, `title`, `h1`
+        - *SEO tags*: `link-canonical`, `meta-description`, `meta-robots`, `meta-viewport`, `meta-charset`, `html-lang`, `img-alt`
+        - *HTTP response*: `header`, `location`, `status`
+        - *Open Graph*: `meta-og:description`, `meta-og:image`, `meta-og:image:height`, `meta-og:image:width`, `meta-og:locale`, `meta-og:logo`, `meta-og:site_name`, `meta-og:title`, `meta-og:type`, `meta-og:url`, `meta-og:updated_time`
+        - *Twitter Card*: `meta-twitter:card`, `meta-twitter:creator`, `meta-twitter:description`, `meta-twitter:image`, `meta-twitter:image:alt`, `meta-twitter:site`, `meta-twitter:title`
+        - *Meta Article*: `meta-article:modified_time`, `meta-article:published_time`, `meta-article:publisher`, `meta-article:section`, `meta-article:tag`
+        - *Meta Itemprop*: `meta-itemprop:author`, `meta-itemprop:description`, `meta-itemprop:image`, `meta-itemprop:name`
+        - *JSON-LD*: `json-ld:@type`, `json-ld:name`, `json-ld:description`, `json-ld:url`, `json-ld:image`, `json-ld:datePublished`, `json-ld:dateModified`, `json-ld:author.name`, `json-ld:aggregateRating.ratingValue`, `json-ld:aggregateRating.reviewCount`, `json-ld:aggregateRating.ratingCount`, `json-ld:Product.name`, `json-ld:Product.description`, `json-ld:Product.offers.price`, `json-ld:Article.headline`, `json-ld:Article.datePublished`, `json-ld:Organization.name`, `json-ld:BreadcrumbList.itemListElement`
+        - *Security*: `csp`, `csp:default-src`, `csp:script-src`, `csp:style-src`, `csp:img-src`, `csp:font-src`, `csp:connect-src`, `csp:frame-src`, `csp:frame-ancestors`, `csp:form-action`, `csp:base-uri`, `csp:object-src`, `csp:media-src`, `csp:worker-src`, `csp:manifest-src`, `csp:upgrade-insecure-requests`
+    enum:
+      - 'html'
+      - 'text'
+      - 'title'
+      - 'h1'
+      - 'link-canonical'
+      - 'meta-description'
+      - 'meta-robots'
+      - 'meta-viewport'
+      - 'meta-charset'
+      - 'html-lang'
+      - 'img-alt'
+      - 'header'
+      - 'location'
+      - 'status'
+      - 'meta-og:description'
+      - 'meta-og:image'
+      - 'meta-og:image:height'
+      - 'meta-og:image:width'
+      - 'meta-og:locale'
+      - 'meta-og:logo'
+      - 'meta-og:site_name'
+      - 'meta-og:title'
+      - 'meta-og:type'
+      - 'meta-og:url'
+      - 'meta-og:updated_time'
+      - 'meta-twitter:card'
+      - 'meta-twitter:creator'
+      - 'meta-twitter:description'
+      - 'meta-twitter:image'
+      - 'meta-twitter:image:alt'
+      - 'meta-twitter:site'
+      - 'meta-twitter:title'
+      - 'meta-article:modified_time'
+      - 'meta-article:published_time'
+      - 'meta-article:publisher'
+      - 'meta-article:section'
+      - 'meta-article:tag'
+      - 'meta-itemprop:author'
+      - 'meta-itemprop:description'
+      - 'meta-itemprop:image'
+      - 'meta-itemprop:name'
+      - 'json-ld:@type'
+      - 'json-ld:name'
+      - 'json-ld:description'
+      - 'json-ld:url'
+      - 'json-ld:image'
+      - 'json-ld:datePublished'
+      - 'json-ld:dateModified'
+      - 'json-ld:author.name'
+      - 'json-ld:aggregateRating.ratingValue'
+      - 'json-ld:aggregateRating.reviewCount'
+      - 'json-ld:aggregateRating.ratingCount'
+      - 'json-ld:Product.name'
+      - 'json-ld:Product.description'
+      - 'json-ld:Product.offers.price'
+      - 'json-ld:Article.headline'
+      - 'json-ld:Article.datePublished'
+      - 'json-ld:Organization.name'
+      - 'json-ld:BreadcrumbList.itemListElement'
+      - 'csp'
+      - 'csp:default-src'
+      - 'csp:script-src'
+      - 'csp:style-src'
+      - 'csp:img-src'
+      - 'csp:font-src'
+      - 'csp:connect-src'
+      - 'csp:frame-src'
+      - 'csp:frame-ancestors'
+      - 'csp:form-action'
+      - 'csp:base-uri'
+      - 'csp:object-src'
+      - 'csp:media-src'
+      - 'csp:worker-src'
+      - 'csp:manifest-src'
+      - 'csp:upgrade-insecure-requests'
     example:
       text
   op:
     type: string
-    enum: [ eq, sub, '!sub', match, '!match', xpath ]
+    enum: [ eq, eqs, sub, '!sub', match, '!match', xpath, exists, '!exists', 'len>', 'len<', unchanged ]
     example: sub
     description: |
       Operators can be:
-      - `eq` — equal to
+      - `eq` — equal to a number. Only for `status`, `h1` and `img-alt`; on `h1` and `img-alt` it compares the number of elements.
+      - `eqs` — is exactly. Not available for `status`.
       - `sub` — contains
       - `!sub` — does not contain
-      - `match` — exact match
-      - `!match` — does not match
-      - `xpath` — XPath checks.
+      - `match` — matches a regular expression
+      - `!match` — does not match a regular expression
+      - `xpath` — matches an XPath expression. Only for `html`.
+      - `exists` — is present. Not available for `status`, `html`, `text`, `header` and `img-alt`.
+      - `!exists` — is not present. Not available for the same types as `exists`.
+      - `len>` — is longer than a number of characters. Only for `title`, `meta-description` and `h1`.
+      - `len<` — is shorter than a number of characters. Only for `title`, `meta-description` and `h1`.
+      - `unchanged` — the value hasn't changed since the stored one. Not available for `html`, `text` and `header`.
+
+      `img-alt` accepts only `eq` and `unchanged`.
   val:
     type: string
     example: 123456
-    description: Value that will be used for the check.
+    description: Value that will be used for the check, always a string. Must be empty for `exists`, `!exists` and `unchanged`, and a whole number for `len>`, `len<` and for `eq` on `h1` and `img-alt`.
   origin:
     type: string
     example: check

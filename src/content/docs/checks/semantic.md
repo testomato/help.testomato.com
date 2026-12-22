@@ -1,72 +1,37 @@
 ---
-title: Semantic checks
+title: SEO and social tags
 sidebar:
-  label: Semantic checks
+  label: SEO and social tags
 ---
-Testomato can check some basics [metadata](https://developer.mozilla.org/en-US/docs/Glossary/Metadata) or semantic tags inside HTML `<head>` tag. 
 
+Testomato can check the parts of a page that search engines and social networks read, such as the title, headings and meta tags. You add them as rules in the **Rules** card of a check or a group. To add a full set of them in one click, use the [SEO presets](/checks/seo-presets/).
 
-![Twitter Semantic](/img/checks/semantic-checks.png)
+## Title, description and H1
 
+Use **is present** to make sure the page has a title, a meta description or an `<h1>`. To keep the text within a certain length, use **is longer than** and **is shorter than** with a number of characters.
 
-### Page title
+For **H1 Heading**, the **equals** operator counts the headings, so **equals** `1` means the page has exactly one `<h1>`. If the heading is only a logo, Testomato reads the image's `alt` text.
 
-The [title tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title) is main and most important anchor for SEO.
-Check `Page <title>` allows you to check exact HTML `<title>` tag content:
+## Other SEO tags
 
-```html
-<title>content...</title>
-```
+You can also check the canonical link, robots meta tag, viewport, charset and the `lang` attribute of the page. **is present** is usually all you need, but you can check for a specific value too, with the same operators as in [string checks](/checks/string-checks/).
 
-### Meta description
+## Image alt attributes
 
-```html
-<meta name="description" content="content..."/>
-```
+**Images Without alt Attribute** counts the images that have no `alt` attribute. Set it to **equals** `0` to get an alert when one is missing. Images with an empty `alt=""` are fine, because that's how decorative images are marked.
 
-### The Open Graph tags
+## Open Graph and Twitter Cards
 
-The [Open Graph protocol](https://ogp.me/) enables any web page to become a rich object in a social graph. 
-For instance, this is used on Facebook to allow any web page to have the same functionality as any other object on Facebook.
+[Open Graph](https://ogp.me/) and Twitter Card tags control how a page looks when someone shares it:
 
 ```html
 <meta property="og:title" content="content..."/>
-<meta property="og:description" content="content..."/>
 <meta property="og:image" content="content..."/>
-<meta property="og:image:height" content="content..."/>
-<meta property="og:image:width" content="content..."/>
-<meta property="og:type" content="content..."/>
-<meta property="og:url" content="content..."/>
-<meta property="og:site_name" content="content..."/>
-<meta property="og:locale" content="content..."/>
-<meta property="og:updated_time" content="content..."/>
-```
-
-and without `og` prefixes
-
-```html
-<meta property="article:modified_time" content="content..."/>
-<meta property="article:published_time" content="content..."/>
-<meta property="article:publisher" content="content..."/>
-<meta property="article:section" content="content..."/>
-<meta property="article:tag" content="content..."/>
-```
-
-### Twitter Cards tags
-
-Testomato allows you to check [Twitter Card](https://developer.twitter.com/en/docs/twitter-for-websites/cards/overview/abouts-cards) markup meta: 
-
-![Twitter Semantic](/img/checks/semantic-checks-twitter.png)
-
-Currently the following markups are supported:
- 
-```html
-<meta name="twitter:title" content="content..."/>
-<meta name="twitter:image" content="content..."/>
-<meta name="twitter:image:alt" content="content..."/>
-<meta name="twitter:description" content="content..."/>
 <meta name="twitter:card" content="content..."/>
-<meta name="twitter:site" content="content..."/>
 ```
 
-Get more information about [Twitter Cards markup](https://developer.twitter.com/en/docs/twitter-for-websites/cards/overview/markup). 
+Each tag has its own rule type, including article tags such as `article:published_time`. To find one, open the rule type dropdown in the **Rules** card and type the tag's name, for example `published`.
+
+## Check SEO and social tags with an AI assistant
+
+An AI assistant connected to the [MCP server](/mcp/) can list every rule type, look at the checks in your project and suggest which rules to add. It can then add or change them for you.
