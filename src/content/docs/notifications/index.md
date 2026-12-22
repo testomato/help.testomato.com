@@ -44,7 +44,7 @@ See [Notification channels](/notifications/channels/) for how to connect each of
 
 ## Email reports and subscriptions
 
-Reports are separate from alerts. Each one sums up uptime, response times and incidents for your active projects.
+Reports are separate from alerts. Each one sums up uptime, response times and incidents for your active projects. To see the same data for one project at any time, open its [Reports page](/monitoring/reports/).
 
 To change how often you get them, open [Account settings](https://testomato.com/app/user/settings#notifications) and choose an **Email report schedule**: daily, weekly, every 2 weeks, monthly or none. New accounts get weekly reports.
 

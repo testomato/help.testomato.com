@@ -29,7 +29,7 @@ You can set up simple checks in seconds to monitor for:
 - Uptime monitoring
 - Response time
 
-All website monitoring results are organized and stored in easy-to-read reports, allowing you to identify error patterns and make responsible decisions based on reliable data.
+All website monitoring results are organized and stored in easy-to-read [reports](/monitoring/reports/), allowing you to identify error patterns and make responsible decisions based on reliable data.
 
 :::tip
 For definitions of terminology used across the UI and API reference, [see the Glossary](/glossary/)
