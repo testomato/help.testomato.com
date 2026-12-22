@@ -116,7 +116,7 @@ Tools marked **Requires confirmation** show what they will do and wait for your 
 | `set_tests_enabled` | Enables or disables checks | |
 | `move_tests` | Moves checks to another check group in the same project | |
 | `find_page_forms` | Lists the forms on a page, to create a form check | |
-| `create_form_test` | Adds a form check that submits a form and checks the response. The check is saved under the URL the form submits to, not the page URL. | |
+| `create_form_test` | Adds a [form check](/checks/form-checks/) that submits a form and checks the response. The check is saved under the URL the form submits to, not the page URL. | |
 | `delete_test` | Deletes a check | Yes |
 | `run_project_tests` | Runs a project's checks now | Yes |
 | `list_value_changes` | Lists the changes that [is unchanged](/checks/change-detection/) rules found and that wait for you to accept them | |

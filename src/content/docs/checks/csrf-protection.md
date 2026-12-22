@@ -4,15 +4,9 @@ slug: checks/CSRF-protection
 ---
 ## Testomato & CSRF protection
 
-Can Testomato handle forms with CSRF protection? The simply answer is NO.
-If your application is protected from cross-site request forgery attacks, it's also
-preventing Testomato from sending requests with [minicrawler](https://github.com/testomato/minicrawler), but we can try to 
-bridge the simplest type of protection by doubling the request.
+Testomato can't submit forms with CSRF protection. A [form check](/checks/form-checks/) sends the values saved with the check, including hidden fields. The CSRF token among them is the one the page had when you added the check. Testomato doesn't load the page again to get a new token, so your site rejects the submission.
 
-* **During the first request**, Testomato ignores HTTP response code - 
-  usually there’s some sort of unauthorized request response,
-  but we update all hidden form params values and save the session.
-* **The second request** is submitted within the same session in the hopes that one of the hidden params has a valid CSRF token
+The [sign-in form](/monitoring/groups/#protected-by-authentication) of a group also sends its saved values. Testomato loads the sign-in page first and keeps its session cookies, but it doesn't update the token.
 
 ## What is CSRF protection
 
