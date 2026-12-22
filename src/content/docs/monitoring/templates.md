@@ -37,7 +37,7 @@ If the checks are all in one project and should share other settings as well, su
 
 A check can use one template. The template's rules run together with the check's own rules and the rules of its group.
 
-When you add a form check or use **Add multiple**, there's no **Apply a template** section. To apply a template to those checks, open each one after saving and choose the template there, one check at a time.
+When you add a [form check](/checks/form-checks/) or use **Add multiple**, there's no **Apply a template** section. To apply a template to those checks, open each one after saving and choose the template there, one check at a time.
 
 ## Use variables
 

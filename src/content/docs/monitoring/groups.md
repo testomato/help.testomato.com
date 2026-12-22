@@ -44,7 +44,7 @@ For examples of request headers worth adding to your checks, see our [header mon
 Testomato can sign in before running a group's checks, so you can monitor pages behind a login. This is available on the **Business** and **Enterprise** plans and during the free trial.
 
 - **HTTP Basic**: enter the protected URL, username and password. When a check's URL asks for credentials, Testomato sends them in the `Authorization` header. This works for every check in the group.
-- **Sign-in form**: enter the sign-in page URL and the name and value of each form field. Before each run, Testomato submits the form and uses the session cookies it gets back for every check in the group.
+- **Sign-in form**: enter the sign-in page URL and the name and value of each form field. Before each run, Testomato submits the form and uses the session cookies it gets back for every check in the group, including [form checks](/checks/form-checks/#forms-behind-a-login).
 
 **Detect from URL** fills in the field names for you if the form is in the page's HTML. If the form isn't in the page's HTML, for example because JavaScript renders it, enter the field names yourself. Testomato submits them as a standard form POST to the sign-in page URL.
 
