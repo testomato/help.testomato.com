@@ -260,3 +260,44 @@
 	background-color: var(--sl-color-gray-6);
 	color: var(--sl-color-gray-3);
 }
+
+/* Opt-in color swatches for legends that explain a chart in the app: write
+   <span class="swatch swatch-up"></span> before the label. The values are the
+   app's own chart colors, so they stay the same in both themes. */
+.sl-markdown-content .swatch {
+	display: inline-block;
+	width: 0.85em;
+	height: 0.85em;
+	margin-inline-end: 0.4em;
+	border-radius: 0.2em;
+	vertical-align: -0.08em;
+}
+
+.sl-markdown-content td:has(> .swatch:first-child) {
+	white-space: nowrap;
+}
+
+.sl-markdown-content .swatch-up {
+	background-color: #00c950;
+}
+
+.sl-markdown-content .swatch-degraded {
+	background-color: #ffb900;
+}
+
+.sl-markdown-content .swatch-down {
+	background-color: #ff2056;
+}
+
+.sl-markdown-content .swatch-no-data {
+	background-color: #f1f5f9;
+	box-shadow: inset 0 0 0 1px var(--sl-color-gray-5);
+}
+
+.sl-markdown-content .swatch-error {
+	background-color: #ef4444;
+}
+
+.sl-markdown-content .swatch-warning {
+	background-color: #f59e0b;
+}
