@@ -15,18 +15,18 @@
     "prettier:diff": "prettier --config .prettierrc --list-different \"**/*.{js,mjs,ts,css}\""
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.0",
-    "@astrojs/starlight": "^0.42.0",
+    "@astrojs/markdown-satteri": "^0.5.1",
+    "@astrojs/starlight": "^0.43.4",
     "@readme/openapi-parser": "^4.1.2",
-    "astro": "^7.3.1",
-    "starlight-openapi": "^0.26.2",
+    "astro": "^7.5.3",
+    "starlight-openapi": "^0.27.3",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "openapi-types": "^12.1.3",
     "prettier": "^3.9.6",
-    "satteri": "^0.10.5",
+    "satteri": "^0.11.7",
     "typescript": "^5.9.3"
   },
   "engines": {

@@ -41,6 +41,10 @@ const apiOperations = [
 export default defineConfig({
   site: 'https://help.testomato.com',
   trailingSlash: 'always',
+  // Starlight 0.43 dropped its forced 'where' strategy. Astro's default,
+  // 'attribute', adds specificity to every scoped rule, which would let the
+  // starlight-openapi styles win over src/styles/testomato.css.
+  scopedStyleStrategy: 'where',
   // Astro 7's default Markdown processor. `remarkPlugins`/`rehypePlugins` would
   // silently swap it for the legacy unified pipeline, so the two plugins below
   // are written against Sätteri's own visitor contract instead.
