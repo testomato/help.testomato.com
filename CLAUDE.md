@@ -19,7 +19,7 @@ pnpm prettier:diff    # Check formatting (dry-run)
 
 ## Architecture
 
-- **Astro 7 + Starlight 0.42**. Starlight's default look, retuned through `src/styles/testomato.css`: the Testomato design tokens mapped onto Starlight's own `--sl-*` properties, plus rules that bring the API reference in line with the rest of the site. One component override, `src/components/Head.astro`, for the Markdown alternate link
+- **Astro 7 + Starlight 0.43**. Starlight's default look, retuned through `src/styles/testomato.css`: the Testomato design tokens mapped onto Starlight's own `--sl-*` properties, plus rules that bring the API reference in line with the rest of the site. One component override, `src/components/Head.astro`, for the Markdown alternate link
 - **URLs** use `trailingSlash: 'always'` with Astro's default directory output. GitHub Pages 301s `/page` to `/page/` for any directory index whatever the config says, so 'never' would only leave every canonical tag disagreeing with the served URL. Don't change either without a redirect plan
 - **Markdown** goes through Sätteri, Astro 7's default processor. Two plugins in `src/markdown/` extend it — `youtube.ts` turns a bare YouTube link into an embed, `links.ts` marks links that leave testomato.com. Both are Sätteri visitors: adding `remarkPlugins`/`rehypePlugins` to the config would silently swap Sätteri for the legacy unified processor
 - **Raw Markdown** for every page is served at `/<slug>.md` by `src/pages/[...slug].md.ts`
